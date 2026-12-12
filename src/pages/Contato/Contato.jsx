@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Copy, Check, Phone, Mail, MessageCircle } from 'lucide-react'
-import { useApp } from '../context/AppContext'
-import { UNIDADE, TELEFONES, EMAIL, wa, mapaUrl } from '../data/dados'
+import { useApp } from '../../context/AppContext'
+import { UNIDADE, TELEFONES, EMAIL, wa, mapaUrl } from '../../data/dados'
 
 function Copiar({ texto }) {
   const [ok, setOk] = useState(false)

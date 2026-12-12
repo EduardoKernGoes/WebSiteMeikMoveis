@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { useApp, STATUS } from '../context/AppContext'
+import { useApp, STATUS } from '../../context/AppContext'
 
 export default function Painel() {
   const { leads, atualizarStatus } = useApp()

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { UNIDADE } from '../data/dados'
+import { UNIDADE } from '../../data/dados'
 
 const ETAPAS = [
   ['Contato e briefing', 'Você conta o que precisa, por WhatsApp, telefone ou formulário. Entendemos uso, estilo e prazo.'],

@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Factory, Ruler, MapPin, Wrench, Hammer, ChevronLeft, ChevronRight } from 'lucide-react'
-import Foto from '../components/Foto'
-import { PROJETOS, wa } from '../data/dados'
+import Foto from '../../components/Foto'
+import { PROJETOS, wa } from '../../data/dados'
 
 const DIFERENCIAIS = [
   [Factory, 'Fabricação própria', 'Toda peça nasce na nossa fábrica, com controle de cada etapa.'],
