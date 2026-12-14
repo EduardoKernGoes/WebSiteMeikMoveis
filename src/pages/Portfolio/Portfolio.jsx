@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { X } from 'lucide-react'
-import Foto from '../components/Foto'
-import { useApp } from '../context/AppContext'
-import { PROJETOS, CATEGORIAS, ACABAMENTOS } from '../data/dados'
+import Foto from '../../components/Foto/Foto'
+import { useApp } from '../../context/AppContext'
+import { PROJETOS, CATEGORIAS, ACABAMENTOS } from '../../data/dados'
+import './Portfolio.css'
 
 export default function Portfolio() {
   const [categoria, setCategoria] = useState('Todas')

@@ -1,0 +1,21 @@
+.tabela-rolagem {
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .95rem;
+}
+th, td {
+    text-align: left;
+    padding: .8rem;
+    border-bottom: 1px solid var(--linha);
+    vertical-align: top;
+}
+th {
+    color: var(--suave);
+    font-weight: 500;
+}
+small {
+    color: var(--suave);
+}

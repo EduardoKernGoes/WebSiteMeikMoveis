@@ -1,10 +1,8 @@
-// Dados institucionais e projetos de demonstração (pt-BR)
-export const WHATS = '5551984530285'
-export const EMAIL = 'projetomeik@gmail.com'
-export const TELEFONES = ['(51) 3246-9675', '(51) 98453-0285']
+export const WHATS = '55519906-1793'
+export const EMAIL = 'atendimento@meikmoveis.com.br'
+export const TELEFONES = ['(51) 3246-9675', '(51) 9906-1793']
 export const wa = (msg) => `https://wa.me/${WHATS}?text=${encodeURIComponent(msg)}`
 
-// Única unidade da Meik atualmente: loja e fábrica na Ponta Grossa. Horário provisório: confirmar com a empresa.
 export const UNIDADE = {
   id: 'Ponta Grossa', papel: 'Loja e fábrica',
   endereco: 'Estrada Serraria, 3365', bairro: 'Ponta Grossa', cidade: 'Porto Alegre/RS',
@@ -23,7 +21,6 @@ export const ACABAMENTOS = [
 ]
 export const PRAZOS = ['Até 30 dias', '30 a 60 dias', '60 a 90 dias', 'Mais de 90 dias', 'Sem pressa']
 
-// "tom" alimenta o placeholder visual; troque por fotos reais em /public.
 export const PROJETOS = [
   { id: 'cozinha-ponta-grossa', titulo: 'Cozinha integrada em carvalho', categoria: 'Cozinhas',
     acabamentos: ['Lâmina natural de madeira', 'Amadeirados', 'Integrado'], tipologia: 'Apartamento de 180 m², Zona Sul',
