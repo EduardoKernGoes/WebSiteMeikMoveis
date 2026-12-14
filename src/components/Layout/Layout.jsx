@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { Menu, X, Phone, Mail, MessageCircle } from 'lucide-react'
-import { UNIDADE, TELEFONES, EMAIL, wa } from '../data/dados'
+import { UNIDADE, TELEFONES, EMAIL, wa } from '../../data/dados'
+import './Layout.css'
 
 const LINKS = [
   ['/', 'Início'], ['/portfolio', 'Portfólio'], ['/sobre', 'A Empresa'], ['/contato', 'Localização e Contato'],

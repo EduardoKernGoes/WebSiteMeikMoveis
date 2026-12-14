@@ -1,13 +1,13 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { AppProvider } from './context/AppContext'
-import Layout from './components/Layout'
-import Inicio from './pages/Inicio'
-import Portfolio from './pages/Portfolio'
-import Sobre from './pages/Sobre'
-import Orcamento from './pages/Orcamento'
-import Painel from './pages/Painel'
-import Contato from './pages/Contato'
-import NaoEncontrada from './pages/NaoEncontrada'
+import Layout from './components/Layout/Layout'
+import Inicio from './pages/Inicio/Inicio'
+import Portfolio from './pages/Portfolio/Portfolio'
+import Sobre from './pages/Sobre/Sobre'
+import Orcamento from './pages/Orcamento/Orcamento'
+import Painel from './pages/Painel/Painel'
+import Contato from './pages/Contato/Contato'
+import NaoEncontrada from './pages/NaoEncontrada/NaoEncontrada'
 
 export default function App() {
   return (

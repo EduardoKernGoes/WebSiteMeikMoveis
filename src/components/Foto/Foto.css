@@ -1,0 +1,17 @@
+.foto {
+    width: 100%;
+    border-radius: var(--r);
+    background:
+        repeating-linear-gradient(
+            90deg,
+            rgba(0,0,0,.06) 0 2px,
+            transparent 2px 11px,
+            rgba(255,255,255,.06) 11px 12px,
+            transparent 12px 27px
+        ),
+        linear-gradient(
+            160deg,
+            var(--a),
+            var(--b)
+        );
+}
