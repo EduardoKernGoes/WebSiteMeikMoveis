@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import { Paperclip, X, MessageCircle } from 'lucide-react'
 import { useApp } from '../../context/AppContext'
 import { CATEGORIAS, PRAZOS, wa } from '../../data/dados'
-import './Orcamento.css'
 
 export default function Orcamento() {
   const { adicionarLead, referencia, setReferencia } = useApp()
